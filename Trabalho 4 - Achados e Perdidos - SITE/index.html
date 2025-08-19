@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página inicial</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <header>
+        <h1>Achados e Perdidos - IFTM</h1>
+        <p>Encontre seu item perdido ou doe para quem precisa!</p>
+    </header>
+
+    <main>
+        <p id="p">Perdeu algo na escola? Não se preocupe! Aqui você encontra os objetos esquecidos pelos corredores do
+            IFTM ou pode descrever o seu para que a gente ajude na busca. Se preferir, ainda pode doar e melhorar a vida
+            de quem tem mais necessidade!</p>
+
+        <h3 class="h3-2">Quantidade de itens perdidos: X</h3>
+        <h3 class="h3-1">Quantidade de itens resgatados por meio de nosso site até o momento: X</h3>
+
+        <section class="objetos">
+            <h2>Itens encontrados</h2>
+            <form action="https://formsubmit.co/achados.e.perdidos.iftm.upt@gmail.com" method="post">
+                <div class="item">
+                    <img src="img/exemplo1.jpg" alt="">
+                    <input type="checkbox" name="objetos" value="Item 1">
+                    <label class="label">Selecionar</label>
+                </div>
+                <div class="item">
+                    <img src="img/exemplo2.jpg" alt="">
+                    <input type="checkbox" name="objetos" value="Item 2">
+                    <label class="label">Selecionar</label>
+                </div>
+
+                <div class="item doacao">
+                    <img src="img/exemplo3.jpg" alt="">
+                    <input type="checkbox" name="doacao" value="Sim">
+                    <label class="label">Quero doar meu objeto</label>
+                </div>
+
+                <button type="submit">Enviar seleção</button>
+            </form>
+        </section>
+
+        <nav class="links">
+            <a href="descricao.html">Não encontrou seu item?</a>
+            <a href="identificacao.html">Identificação e Feedback</a>
+        </nav>
+    </main>
+
+    <footer>
+        <p>IFTM - Campus Uberaba Parque Tecnológico - 2025</p>
+    </footer>
+</body>
+
+</html>
